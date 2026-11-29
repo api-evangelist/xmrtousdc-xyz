@@ -1,4 +1,4 @@
-# xmrtousdc-xyz
+# Swapper
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-xmrtousdc-xyz is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://xmrtousdc.xyz/
+Swapper is a decentralized swap service that enables users and AI agents to exchange Monero (XMR) for USDC on the Arbitrum One network without requiring accounts, KYC, or wallet connections. It provides a public MCP endpoint and an Agent API, detailed in an OpenAPI spec, allowing automated quoting, order creation, and tracking. The service emphasizes privacy, with no user accounts, and offers support via email. It also publishes legal documents such as privacy policy, terms of service, and security information.
+
+**Areas:** Swap · Cryptocurrency · DeFi · API · Agent
+
+## Swapper on APIs.io
+
+Everything profiled for Swapper is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/xmrtousdc-xyz/](https://apis.io/providers/xmrtousdc-xyz/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Swapper Agent API](https://apis.io/apis/xmrtousdc-xyz/xmrtousdc-xyz-agent-api/) — The agent API from Swapper — 16 operation(s) for agent.
+- [Swapper Discovery API](https://apis.io/apis/xmrtousdc-xyz/xmrtousdc-xyz-discovery-api/) — The discovery API from Swapper — 3 operation(s) for discovery.
+- [Swapper Swap API](https://apis.io/apis/xmrtousdc-xyz/xmrtousdc-xyz-swap-api/) — The swap API from Swapper — 1 operation(s) for swap.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Swapper Agentic Access](https://apis.io/agentic-access/xmrtousdc-xyz/xmrtousdc-xyz-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AgentQuoteRequest](https://apis.io/schemas/xmrtousdc-xyz/xmrtousdc-xyz-agent-quote-request/)
+- [AgentSwapRequest](https://apis.io/schemas/xmrtousdc-xyz/xmrtousdc-xyz-agent-swap-request/)
+- [Capabilities](https://apis.io/schemas/xmrtousdc-xyz/xmrtousdc-xyz-capabilities/)
+- [CreateResponse](https://apis.io/schemas/xmrtousdc-xyz/xmrtousdc-xyz-create-response/)
+- [QuoteResponse](https://apis.io/schemas/xmrtousdc-xyz/xmrtousdc-xyz-quote-response/)
+- [StatusResponse](https://apis.io/schemas/xmrtousdc-xyz/xmrtousdc-xyz-status-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Xmrtousdc Xyz Context](https://apis.io/jsonld/xmrtousdc-xyz/xmrtousdc-xyz-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Swapper API Rules](https://apis.io/rules/xmrtousdc-xyz/xmrtousdc-xyz-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Swapper Domain Security](https://apis.io/security/xmrtousdc-xyz/xmrtousdc-xyz-domain-security/)
+- [Swapper Vulnerability Disclosure](https://apis.io/security/xmrtousdc-xyz/xmrtousdc-xyz-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://xmrtousdc.xyz/)
+- [Documentation](https://docs.xmrtousdc.xyz/)
+- [API reference](https://xmrtousdc.xyz/api/v1/agent/quickstart)
+- [Security](https://xmrtousdc.xyz/security)
+- [Terms of service](https://xmrtousdc.xyz/terms)
+- [Privacy policy](https://xmrtousdc.xyz/privacy)
+
+## API Evangelist rating
+
+**Kin Score 41.1** — developing · rubric 0.27.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 61.7 |
+| Contract quality | 55.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 23.1 |
+| Access clarity | 21.1 |
+
+**Agent readiness 52.7** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/xmrtousdc-xyz/](https://apis.io/providers/xmrtousdc-xyz/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Swapper: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/xmrtousdc-xyz/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
